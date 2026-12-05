@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<problem>
+    <id>1</id>
+    <name>Understanding Recursion Mechanics</name>
+    <language>Java</language>
+    <sampleTreeRoot>project</sampleTreeRoot>
+    <expectedTotalSizeKB>380</expectedTotalSizeKB>
+</problem>

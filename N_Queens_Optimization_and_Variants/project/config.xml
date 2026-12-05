@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<problem>
+    <id>3</id>
+    <name>N-Queens Optimization and Variants</name>
+    <language>Java</language>
+    <boardSizes>4,8</boardSizes>
+    <optimizations>1D-array,O1-diagonal-tracking,early-exit</optimizations>
+</problem>

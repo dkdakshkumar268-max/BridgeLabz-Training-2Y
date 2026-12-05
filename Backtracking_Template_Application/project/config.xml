@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<problem>
+    <id>2</id>
+    <name>Backtracking Template Application</name>
+    <language>Java</language>
+    <gridSize>4x4</gridSize>
+    <targetWord>DREAM</targetWord>
+    <directions>8</directions>
+</problem>
